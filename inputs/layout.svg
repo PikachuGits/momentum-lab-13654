@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1510 1030" width="1510" height="1030" role="img" aria-labelledby="title description">
+<title id="title">配重车的动量交接 · 响应式标注图</title>
+<desc id="description">宽屏轨道右侧放配重控制和探针，窄屏移到轨道下。按世界坐标和条形范围定位实心端点。</desc>
+<defs>
+ <style>
+  text{font:18px system-ui,sans-serif;fill:#1d3552}
+  .head{font-size:29px;font-weight:700}.bold{font-weight:650}
+  .blue{fill:#215ad4}.small{font-size:15px}.pale{fill:#dceeff}
+  .box{fill:white;stroke:#bdcce0;stroke-width:1.5}
+  .dim{stroke:#235bd8;stroke-width:1.4;fill:none;marker-start:url(#tick);marker-end:url(#tick)}
+ </style>
+ <marker id="tick" markerWidth="10" markerHeight="12" refX="5" refY="6" orient="auto"><path d="M5 0V12" stroke="#235bd8"/></marker>
+ <pattern id="ticks" x="26" width="52" height="18" patternUnits="userSpaceOnUse"><path d="M0 0V16M10.4 0V7M20.8 0V7M31.2 0V7M41.6 0V7" stroke="#b5d6ef" stroke-width="1.6"/></pattern>
+ <g id="rail">
+  <rect width="728" height="236" rx="12" fill="#112440"/>
+  <text x="19" y="31" class="pale">实验号 · 碰前</text><text x="629" y="31" class="pale">t = 0 s</text>
+  <path d="M0 166H728" stroke="#86a1bf" stroke-width="8"/>
+  <rect y="180" width="728" height="16" fill="url(#ticks)"/>
+  <rect x="78" y="121" width="104" height="41" rx="6" fill="#53dffc"/>
+  <rect x="416" y="121" width="104" height="41" rx="6" fill="#ffad48"/>
+  <text x="105" y="148" class="bold">A · 2 kg</text><text x="443" y="148" class="bold">B · m</text>
+  <path d="M130 80H180L170 73M180 80L170 87" stroke="#53dffc" stroke-width="3" fill="none"/>
+  <circle cx="468" cy="80" r="5" fill="#ffad48"/>
+  <path d="M130 91V181M468 91V181" stroke="white" stroke-dasharray="4 4"/>
+  <path d="M130 175l6 6-6 6-6-6Z" fill="#00efff"/><path d="M468 175l6 6-6 6-6-6Z" fill="#ff8533"/>
+  <text x="107" y="217" class="pale">2 m</text><text x="444" y="217" class="pale">8.5 m</text>
+  <text x="594" y="217" class="pale">x → 正向</text>
+ </g>
+</defs>
+<rect width="1510" height="1030" fill="#f1f5fb"/>
+<text x="44" y="57" class="head">配重车的动量交接</text>
+<text x="355" y="56" class="blue">界面规格　/　相对位置与换算　/　单位 CSS px</text>
+<text x="44" y="109" class="bold">宽屏 1280 × 900</text>
+<text x="1120" y="109" class="bold">窄屏 390 × 844</text>
+<path d="M46 149H774M792 149H1056" class="dim"/>
+<text x="286" y="138" class="blue small">轨道画布 W = 832，H = 330</text>
+<text x="856" y="138" class="blue small">侧栏宽 332</text>
+<use href="#rail" x="46" y="171"/>
+<rect x="46" y="414" width="728" height="86" rx="12" class="box"/>
+<path d="M68 438H749" stroke="#cedbef" stroke-width="5"/>
+<path d="M494 429V447" stroke="#2259ed" stroke-width="3"/>
+<text x="65" y="476">播放　 后退 / 前进　 步号　　　 接触　　　　 倍速　 回起点</text>
+<rect x="792" y="171" width="264" height="155" rx="12" class="box"/>
+<text x="810" y="206" class="bold">配重设置　　　　 复原</text>
+<text x="810" y="246">右车质量 m（kg）　 ✓</text>
+<text x="810" y="291" class="blue">1　 2　 3　 4　 5　 6</text>
+<rect x="792" y="333" width="264" height="167" rx="12" fill="#e2edff"/>
+<text x="810" y="370" class="bold">A 车碰后速度　 m/s</text>
+<text x="810" y="408">上次读数 / 先预测</text>
+<text x="810" y="446" class="blue">A　　 碰前　　 碰后</text><text x="810" y="476" class="blue">B　　 碰前　　 碰后</text>
+<rect x="46" y="518" width="496" height="127" rx="12" class="box"/>
+<text x="67" y="552" class="bold">分体动量　kg·m/s</text>
+<path d="M78 587H496M78 613H496" stroke="#dce6f4" stroke-width="10"/>
+<path d="M197 570V631" stroke="#1c395b" stroke-width="2"/>
+<path d="M197 587H376" stroke="#008caa" stroke-width="10"/>
+<circle cx="376" cy="587" r="5" fill="#005f86"/><circle cx="197" cy="613" r="5" fill="#a94804"/>
+<text x="371" y="552" class="blue small">−8 … 0 … 20</text>
+<rect x="560" y="518" width="496" height="127" rx="12" class="box"/>
+<text x="580" y="552" class="bold">动能分配　J</text>
+<text x="941" y="552" class="blue small">0 … 36</text>
+<path d="M598 587H1016" stroke="#008caa" stroke-width="10"/>
+<path d="M598 613H1016" stroke="#dce6f4" stroke-width="10"/>
+<circle cx="1016" cy="587" r="5" fill="#005f86"/><circle cx="598" cy="613" r="5" fill="#a94804"/>
+<text x="46" y="685" class="bold">下方延续时间曲线与接触记录，可滚动。桌面内容宽 1184，间距 18。</text>
+<path d="M1080 102V718" stroke="#c3d2e5" stroke-dasharray="4 6"/>
+<path d="M1116 149H1480" class="dim"/><text x="1161" y="138" class="blue small">轨道画布 W = 364，H = 220</text>
+<use href="#rail" transform="translate(1116 171) scale(.5)"/>
+<rect x="1116" y="296" width="364" height="60" rx="9" class="box"/><text x="1132" y="333">时间轴 · 播放 · 单步 · 倍速</text>
+<rect x="1116" y="366" width="364" height="92" rx="9" class="box"/>
+<text x="1132" y="401">右车质量 m（kg）　　 确认</text><text x="1132" y="435" class="blue">滑杆与六枚配重块　　　　 复原</text>
+<rect x="1116" y="460" width="364" height="99" rx="9" fill="#e2edff"/>
+<text x="1132" y="500" class="bold">探针与上次</text><text x="1310" y="500">A、B 碰前后</text>
+<text x="1132" y="534">m/s</text><text x="1310" y="534">有向箭头</text>
+<rect x="1116" y="569" width="364" height="70" rx="9" class="box"/><text x="1132" y="611">分体动量　　　　　　 守恒检查</text>
+<text x="1116" y="678" class="small">内容宽 366，间距 10，能量和日志接在下方。</text>
+<rect x="44" y="725" width="1438" height="270" rx="14" class="box"/>
+<text x="69" y="767" class="bold">关键标记　/　以各自画布左上角为原点，尺寸以文字为准。示意图纵向压缩。</text>
+<text x="69" y="810">轨道　 X = W × (x + 0.5) / 14，车长 2W / 14。质心菱形 Y = round(0.708H) + D，D 为 31，H 小于 260 时取 20。</text>
+<text x="69" y="852">条形　 X = 27 + (W − 27 − R) × (值 − 下限) / (上限 − 下限)，R 为 86，W 小于 420 时取 66。动量和动能范围见上图。</text>
+<text x="69" y="894">端点　 Y = 8 + (H − 35) × f，A 取 f = 0.25，B 取 0.75。实心端点即当前值，空心刻线为初值。</text>
+<text x="69" y="936">测量　 先换算为 CSS px。轨道 A / B 菱形用 #00efff / #ff8533，条端用 #005f86 / #a94804。关键标记中心允许误差 1 px。</text>
+<text x="69" y="973" class="small blue">箭头起点在质心正上方，Y = round(0.32H)。低速保障方向可辨，零速用空心点，定量以数值与标记为准。</text>
+</svg>

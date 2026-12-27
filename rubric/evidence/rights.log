@@ -1,0 +1,3 @@
+PASS direct playwright@1.66.0 Apache-2.0 texts=6
+PASS transitive playwright-core@1.66.0 Apache-2.0 texts=6
+PASS catalog=complete files=84 lock=2 texts=12 sections=4 PNG=16

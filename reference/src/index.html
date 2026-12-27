@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#102039">
+  <title>配重车的动量交接 · 轨道实验室</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="main.css">
+</head>
+<body>
+<header>
+  <div class="wrap strip">
+    <div class="brand">
+      <svg width="37" height="31" viewBox="0 0 37 31" aria-hidden="true"><path d="M1 22 12 3h7L8 22zm9 6L24 3h7L17 28z" fill="#2259ef"/><circle cx="29" cy="21" r="7" fill="#2259ef"/></svg>
+      轨道实验室 <span>力学实验系列</span>
+    </div>
+    <div class="tools">
+      <button id="help"><i data-i="book"></i>实验指南</button>
+      <button id="save"><i data-i="download"></i>导出<span> JSON</span></button>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <div class="heading">
+    <h1>配重车的动量交接</h1><span class="kind">一维完全弹性正碰</span>
+    <p>给 B 车加上配重，A 车什么时候会反向？</p>
+  </div>
+  <div class="layout">
+    <section class="panel apparatus" aria-label="轨道与播放">
+      <div class="scene">
+        <div class="sceneHead">
+          <b id="trial"></b><span id="phase"></span>
+          <span id="time"></span><small>s</small>
+        </div>
+        <span class="hint">点 A 看碰前　·　点 B 看碰后</span>
+        <canvas id="track" title="点击 A 车看接触前一步，点击 B 车看碰后一步" aria-label="一维轨道，右为正方向"></canvas>
+      </div>
+      <div class="transport">
+        <div class="seeker">
+          <label for="cursor">0 s</label>
+          <input type="range" min="0" step="1" id="cursor" value="0" aria-label="时间步">
+          <span id="end"></span><button id="contact"></button>
+        </div>
+        <div class="buttons">
+          <button id="play" class="blue" aria-label="播放"><i data-i="play"></i><span>播放</span></button>
+          <button id="prev" title="后退一步（←）" aria-label="后退一步"><i data-i="prev"></i></button>
+          <button id="next" title="前进一步（→）" aria-label="前进一步"><i data-i="next"></i></button>
+          <span id="step"></span>
+          <select aria-label="播放速度" id="rate">
+            <option value="0.1">0.1×</option><option value="0.25" selected>0.25×</option>
+            <option value="0.5">0.5×</option><option value="1">1×</option>
+          </select>
+          <button id="rewind" title="回到本次实验起点"><i data-i="rewind"></i>回起点</button>
+        </div>
+      </div>
+    </section>
+    <section class="panel config">
+      <div class="options">
+        <div class="line"><h2><i data-i="layers"></i>配重设置</h2>
+          <button id="reset"><i data-i="reset"></i>复原</button>
+        </div>
+        <form novalidate>
+          <label id="massName" for="mass"></label>
+          <div class="massBox">
+            <input type="number" id="mass" required inputmode="decimal" aria-describedby="error">
+            <button type="submit" aria-label="确认质量" title="确认质量"><i data-i="check"></i></button>
+          </div>
+          <span id="error" role="alert"></span>
+        </form>
+        <input id="range" type="range" aria-label="右车质量滑杆">
+        <div id="tiles" aria-label="点击砝码选择总质量"></div>
+      </div>
+      <div class="probe">
+        <div class="line"><h2><i data-i="target"></i>A 车碰后速度</h2><button id="cover">先预测</button></div>
+        <div class="reading"><strong id="probe"></strong> m/s <span id="sign"></span></div>
+        <div id="compare"></div>
+        <div class="vectors">
+          <div class="vectorRow"><span>m/s</span><b>碰前</b><b>碰后</b></div>
+          <div class="vectorRow"><b class="a">A</b><div id="a0"></div><div id="a1"></div></div>
+          <div class="vectorRow"><b class="b">B</b><div id="b0"></div><div id="b1"></div></div>
+        </div>
+      </div>
+    </section>
+    <div class="ledgers">
+      <section class="panel account">
+        <div class="line"><h2>分体动量 <small>kg·m/s</small></h2><span id="totalP"></span></div>
+        <canvas id="momentum" aria-label="当前 A、B 车有向动量"></canvas>
+      </section>
+      <section class="panel account">
+        <div class="line"><h2>动能分配 <small>J</small></h2><span id="totalK"></span></div>
+        <canvas id="energy" aria-label="当前 A、B 车动能"></canvas>
+      </section>
+    </div>
+    <section class="panel chart">
+      <div class="line"><h2>动量随时间变化 <small>kg·m/s</small></h2><div id="legend"></div></div>
+      <canvas id="history" aria-label="完整实验对照，竖线跟随当前时间"></canvas>
+    </section>
+    <section class="panel log">
+      <div class="line"><h2>接触记录</h2><span id="count"></span></div>
+      <div id="logBody"></div>
+      <div id="checks"></div>
+    </section>
+  </div>
+  <footer>理想无摩擦轨道 · 正向向右 · 恢复系数 e = 1 <span>空格 播放 / 暂停　← → 逐步观察</span></footer>
+</main>
+<dialog id="guide">
+  <div class="line"><h2>实验指南</h2><button id="close" aria-label="关闭"><i data-i="close"></i></button></div>
+  <h3>01　先做预测</h3>
+  <p>A 车质量 2 kg，初速向右 6 m/s。B 车静止，底座重 1 kg。点「先预测」遮住碰后速度和轨迹预览。点一枚砝码选总质量，或拖动滑杆，每格 0.25 kg。也可以输入数值后点 ✓。改参自动暂停并从头重算。</p>
+  <h3>02　分辨方向</h3>
+  <p>点播放，或点时间轴上的「接触」跳至首个碰后步。直接点轨道上的 A 车看接触前一步，点 B 车看碰后一步。也可用左右方向键。箭头长短示意速率，低速时保留最小可辨长度，圆点表示静止。车底菱形对准质心，车头缓冲块是接触面。动量条向左表示负值，空心刻线标记碰前值。</p>
+  <h3>03　检查守恒</h3>
+  <p>比较分体动量与动能之和。改变配重，对照上一次的虚线。回起点保留本次参数，复原则恢复默认质量和速度档。导出文件包含本次全程、游标、已发生的接触、变更记录和上一次实验。遮挡只作用于页面预览。</p>
+  <p class="fine">只研究直轨、无摩擦、无转动的完全弹性正碰。轨道刻度以米计，车轮与配重高度为示意。固定步长 0.02 s，触点时刻在步内精确求解。</p>
+</dialog>
+<script type="module" src="main.js"></script>
+</body>
+</html>

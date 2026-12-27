@@ -1,0 +1,17 @@
+{
+  "name": "inertia-track",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/serve.mjs --dev",
+    "preview": "node scripts/serve.mjs",
+    "test": "node ../rubric/tests/run.mjs",
+    "replay": "node ../rubric/tests/replay.mjs",
+    "fault": "node ../rubric/tests/replay.mjs --fault",
+    "audit:files": "node ../rubric/tests/rights.mjs"
+  },
+  "devDependencies": { "playwright": "1.66.0" }
+}

@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "title": "配重车的动量交接",
+  "units": { "length": "m", "time": "s", "mass": "kg", "velocity": "m/s", "momentum": "kg·m/s", "energy": "J", "angle": "rad", "omega": "rad/s" },
+  "bodies": [
+    { "id": "A", "x": 2, "y": 0, "length": 2, "angle": 0, "v": 6, "omega": 0, "mass": 2 },
+    { "id": "B", "x": 8.5, "y": 0, "length": 2, "angle": 0, "v": 0, "omega": 0, "mass": 1 }
+  ],
+  "control": { "name": "右车质量 m（kg）", "target": "B", "min": 1, "max": 6, "step": 0.25, "base": 1 },
+  "track": { "min": -0.5, "max": 13.5, "major": 1, "minor": 0.2, "positive": "right" },
+  "clock": { "dt": 0.02, "steps": 60, "rate": 0.25, "referenceSteps": [0, 37, 38, 60] },
+  "restitution": 1,
+  "probe": { "body": "A", "field": "v", "phase": "outgoing", "sampleStep": 38 }
+}

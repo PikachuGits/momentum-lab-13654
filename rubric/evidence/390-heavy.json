@@ -1,0 +1,5210 @@
+{
+  "schema": 1,
+  "current": {
+    "step": 38,
+    "time": 0.76,
+    "bodies": [
+      {
+        "id": "A",
+        "x": 6.469999999999998,
+        "y": 0,
+        "length": 2,
+        "angle": 0,
+        "v": -3,
+        "omega": 0,
+        "mass": 2
+      },
+      {
+        "id": "B",
+        "x": 8.530000000000001,
+        "y": 0,
+        "length": 2,
+        "angle": 0,
+        "v": 3,
+        "omega": 0,
+        "mass": 6
+      }
+    ],
+    "p": [
+      -6,
+      18
+    ],
+    "k": [
+      9,
+      27
+    ],
+    "momentum": 12,
+    "energy": 36,
+    "dP": 0,
+    "dK": 0,
+    "eventCount": 1
+  },
+  "elapsedEvents": [
+    {
+      "step": 38,
+      "ids": [
+        "A",
+        "B"
+      ],
+      "time": 0.7499999999999993,
+      "offset": 0.009999999999999343,
+      "remaining": 0.010000000000000658,
+      "x": 7.5,
+      "n": 1,
+      "impulse": 18,
+      "incoming": [
+        {
+          "id": "A",
+          "x": 6.5,
+          "y": 0,
+          "length": 2,
+          "angle": 0,
+          "v": 6,
+          "omega": 0,
+          "mass": 2
+        },
+        {
+          "id": "B",
+          "x": 8.5,
+          "y": 0,
+          "length": 2,
+          "angle": 0,
+          "v": 0,
+          "omega": 0,
+          "mass": 6
+        }
+      ],
+      "outgoing": [
+        {
+          "id": "A",
+          "x": 6.5,
+          "y": 0,
+          "length": 2,
+          "angle": 0,
+          "v": -3,
+          "omega": 0,
+          "mass": 2
+        },
+        {
+          "id": "B",
+          "x": 8.5,
+          "y": 0,
+          "length": 2,
+          "angle": 0,
+          "v": 3,
+          "omega": 0,
+          "mass": 6
+        }
+      ]
+    }
+  ],
+  "rate": 0.25,
+  "playing": false,
+  "run": {
+    "id": 6,
+    "initial": {
+      "schema": 1,
+      "title": "配重车的动量交接",
+      "units": {
+        "length": "m",
+        "time": "s",
+        "mass": "kg",
+        "velocity": "m/s",
+        "momentum": "kg·m/s",
+        "energy": "J",
+        "angle": "rad",
+        "omega": "rad/s"
+      },
+      "bodies": [
+        {
+          "id": "A",
+          "x": 2,
+          "y": 0,
+          "length": 2,
+          "angle": 0,
+          "v": 6,
+          "omega": 0,
+          "mass": 2
+        },
+        {
+          "id": "B",
+          "x": 8.5,
+          "y": 0,
+          "length": 2,
+          "angle": 0,
+          "v": 0,
+          "omega": 0,
+          "mass": 6
+        }
+      ],
+      "control": {
+        "name": "右车质量 m（kg）",
+        "target": "B",
+        "min": 1,
+        "max": 6,
+        "step": 0.25,
+        "base": 1
+      },
+      "track": {
+        "min": -0.5,
+        "max": 13.5,
+        "major": 1,
+        "minor": 0.2,
+        "positive": "right"
+      },
+      "clock": {
+        "dt": 0.02,
+        "steps": 60,
+        "rate": 0.25,
+        "referenceSteps": [
+          0,
+          37,
+          38,
+          60
+        ]
+      },
+      "restitution": 1,
+      "probe": {
+        "body": "A",
+        "field": "v",
+        "phase": "outgoing",
+        "sampleStep": 38
+      }
+    },
+    "changes": [
+      {
+        "id": 1,
+        "source": "load",
+        "fromStep": 0,
+        "fromMass": null,
+        "mass": 1
+      },
+      {
+        "id": 2,
+        "source": "number",
+        "fromStep": 3,
+        "fromMass": 1,
+        "mass": 4
+      },
+      {
+        "id": 3,
+        "source": "reset",
+        "fromStep": 38,
+        "fromMass": 4,
+        "mass": 1
+      },
+      {
+        "id": 4,
+        "source": "reset",
+        "fromStep": 0,
+        "fromMass": 1,
+        "mass": 1
+      },
+      {
+        "id": 5,
+        "source": "plate",
+        "fromStep": 60,
+        "fromMass": 1,
+        "mass": 2
+      },
+      {
+        "id": 6,
+        "source": "plate",
+        "fromStep": 38,
+        "fromMass": 2,
+        "mass": 6
+      }
+    ],
+    "probe": -3,
+    "frames": [
+      {
+        "step": 0,
+        "time": 0,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 2,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 6
+          }
+        ],
+        "p": [
+          12,
+          0
+        ],
+        "k": [
+          36,
+          0
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 0
+      },
+      {
+        "step": 1,
+        "time": 0.02,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 2.12,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 6
+          }
+        ],
+        "p": [
+          12,
+          0
+        ],
+        "k": [
+          36,
+          0
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 0
+      },
+      {
+        "step": 2,
+        "time": 0.04,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 2.24,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 6
+          }
+        ],
+        "p": [
+          12,
+          0
+        ],
+        "k": [
+          36,
+          0
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 0
+      },
+      {
+        "step": 3,
+        "time": 0.06,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 2.3600000000000003,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 6
+          }
+        ],
+        "p": [
+          12,
+          0
+        ],
+        "k": [
+          36,
+          0
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 0
+      },
+      {
+        "step": 4,
+        "time": 0.08,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 2.4800000000000004,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 6
+          }
+        ],
+        "p": [
+          12,
+          0
+        ],
+        "k": [
+          36,
+          0
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 0
+      },
+      {
+        "step": 5,
+        "time": 0.1,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 2.6000000000000005,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 6
+          }
+        ],
+        "p": [
+          12,
+          0
+        ],
+        "k": [
+          36,
+          0
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 0
+      },
+      {
+        "step": 6,
+        "time": 0.12,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 2.7200000000000006,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 6
+          }
+        ],
+        "p": [
+          12,
+          0
+        ],
+        "k": [
+          36,
+          0
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 0
+      },
+      {
+        "step": 7,
+        "time": 0.14,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 2.8400000000000007,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 6
+          }
+        ],
+        "p": [
+          12,
+          0
+        ],
+        "k": [
+          36,
+          0
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 0
+      },
+      {
+        "step": 8,
+        "time": 0.16,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 2.960000000000001,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 6
+          }
+        ],
+        "p": [
+          12,
+          0
+        ],
+        "k": [
+          36,
+          0
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 0
+      },
+      {
+        "step": 9,
+        "time": 0.18,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 3.080000000000001,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 6
+          }
+        ],
+        "p": [
+          12,
+          0
+        ],
+        "k": [
+          36,
+          0
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 0
+      },
+      {
+        "step": 10,
+        "time": 0.2,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 3.200000000000001,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 6
+          }
+        ],
+        "p": [
+          12,
+          0
+        ],
+        "k": [
+          36,
+          0
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 0
+      },
+      {
+        "step": 11,
+        "time": 0.22,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 3.320000000000001,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 6
+          }
+        ],
+        "p": [
+          12,
+          0
+        ],
+        "k": [
+          36,
+          0
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 0
+      },
+      {
+        "step": 12,
+        "time": 0.24,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 3.4400000000000013,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 6
+          }
+        ],
+        "p": [
+          12,
+          0
+        ],
+        "k": [
+          36,
+          0
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 0
+      },
+      {
+        "step": 13,
+        "time": 0.26,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 3.5600000000000014,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 6
+          }
+        ],
+        "p": [
+          12,
+          0
+        ],
+        "k": [
+          36,
+          0
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 0
+      },
+      {
+        "step": 14,
+        "time": 0.28,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 3.6800000000000015,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 6
+          }
+        ],
+        "p": [
+          12,
+          0
+        ],
+        "k": [
+          36,
+          0
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 0
+      },
+      {
+        "step": 15,
+        "time": 0.3,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 3.8000000000000016,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 6
+          }
+        ],
+        "p": [
+          12,
+          0
+        ],
+        "k": [
+          36,
+          0
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 0
+      },
+      {
+        "step": 16,
+        "time": 0.32,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 3.9200000000000017,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 6
+          }
+        ],
+        "p": [
+          12,
+          0
+        ],
+        "k": [
+          36,
+          0
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 0
+      },
+      {
+        "step": 17,
+        "time": 0.34,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 4.040000000000002,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 6
+          }
+        ],
+        "p": [
+          12,
+          0
+        ],
+        "k": [
+          36,
+          0
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 0
+      },
+      {
+        "step": 18,
+        "time": 0.36,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 4.160000000000002,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 6
+          }
+        ],
+        "p": [
+          12,
+          0
+        ],
+        "k": [
+          36,
+          0
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 0
+      },
+      {
+        "step": 19,
+        "time": 0.38,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 4.280000000000002,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 6
+          }
+        ],
+        "p": [
+          12,
+          0
+        ],
+        "k": [
+          36,
+          0
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 0
+      },
+      {
+        "step": 20,
+        "time": 0.4,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 4.400000000000002,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 6
+          }
+        ],
+        "p": [
+          12,
+          0
+        ],
+        "k": [
+          36,
+          0
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 0
+      },
+      {
+        "step": 21,
+        "time": 0.42,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 4.520000000000002,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 6
+          }
+        ],
+        "p": [
+          12,
+          0
+        ],
+        "k": [
+          36,
+          0
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 0
+      },
+      {
+        "step": 22,
+        "time": 0.44,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 4.640000000000002,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 6
+          }
+        ],
+        "p": [
+          12,
+          0
+        ],
+        "k": [
+          36,
+          0
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 0
+      },
+      {
+        "step": 23,
+        "time": 0.46,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 4.7600000000000025,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 6
+          }
+        ],
+        "p": [
+          12,
+          0
+        ],
+        "k": [
+          36,
+          0
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 0
+      },
+      {
+        "step": 24,
+        "time": 0.48,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 4.880000000000003,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 6
+          }
+        ],
+        "p": [
+          12,
+          0
+        ],
+        "k": [
+          36,
+          0
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 0
+      },
+      {
+        "step": 25,
+        "time": 0.5,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 5.000000000000003,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 6
+          }
+        ],
+        "p": [
+          12,
+          0
+        ],
+        "k": [
+          36,
+          0
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 0
+      },
+      {
+        "step": 26,
+        "time": 0.52,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 5.120000000000003,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 6
+          }
+        ],
+        "p": [
+          12,
+          0
+        ],
+        "k": [
+          36,
+          0
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 0
+      },
+      {
+        "step": 27,
+        "time": 0.54,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 5.240000000000003,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 6
+          }
+        ],
+        "p": [
+          12,
+          0
+        ],
+        "k": [
+          36,
+          0
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 0
+      },
+      {
+        "step": 28,
+        "time": 0.56,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 5.360000000000003,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 6
+          }
+        ],
+        "p": [
+          12,
+          0
+        ],
+        "k": [
+          36,
+          0
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 0
+      },
+      {
+        "step": 29,
+        "time": 0.58,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 5.480000000000003,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 6
+          }
+        ],
+        "p": [
+          12,
+          0
+        ],
+        "k": [
+          36,
+          0
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 0
+      },
+      {
+        "step": 30,
+        "time": 0.6,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 5.600000000000003,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 6
+          }
+        ],
+        "p": [
+          12,
+          0
+        ],
+        "k": [
+          36,
+          0
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 0
+      },
+      {
+        "step": 31,
+        "time": 0.62,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 5.720000000000003,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 6
+          }
+        ],
+        "p": [
+          12,
+          0
+        ],
+        "k": [
+          36,
+          0
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 0
+      },
+      {
+        "step": 32,
+        "time": 0.64,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 5.840000000000003,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 6
+          }
+        ],
+        "p": [
+          12,
+          0
+        ],
+        "k": [
+          36,
+          0
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 0
+      },
+      {
+        "step": 33,
+        "time": 0.66,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 5.9600000000000035,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 6
+          }
+        ],
+        "p": [
+          12,
+          0
+        ],
+        "k": [
+          36,
+          0
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 0
+      },
+      {
+        "step": 34,
+        "time": 0.68,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 6.080000000000004,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 6
+          }
+        ],
+        "p": [
+          12,
+          0
+        ],
+        "k": [
+          36,
+          0
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 0
+      },
+      {
+        "step": 35,
+        "time": 0.7000000000000001,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 6.200000000000004,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 6
+          }
+        ],
+        "p": [
+          12,
+          0
+        ],
+        "k": [
+          36,
+          0
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 0
+      },
+      {
+        "step": 36,
+        "time": 0.72,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 6.320000000000004,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 6
+          }
+        ],
+        "p": [
+          12,
+          0
+        ],
+        "k": [
+          36,
+          0
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 0
+      },
+      {
+        "step": 37,
+        "time": 0.74,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 6.440000000000004,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 6
+          }
+        ],
+        "p": [
+          12,
+          0
+        ],
+        "k": [
+          36,
+          0
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 0
+      },
+      {
+        "step": 38,
+        "time": 0.76,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 6.469999999999998,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": -3,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.530000000000001,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 3,
+            "omega": 0,
+            "mass": 6
+          }
+        ],
+        "p": [
+          -6,
+          18
+        ],
+        "k": [
+          9,
+          27
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 1
+      },
+      {
+        "step": 39,
+        "time": 0.78,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 6.409999999999998,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": -3,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.590000000000002,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 3,
+            "omega": 0,
+            "mass": 6
+          }
+        ],
+        "p": [
+          -6,
+          18
+        ],
+        "k": [
+          9,
+          27
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 1
+      },
+      {
+        "step": 40,
+        "time": 0.8,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 6.349999999999999,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": -3,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.650000000000002,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 3,
+            "omega": 0,
+            "mass": 6
+          }
+        ],
+        "p": [
+          -6,
+          18
+        ],
+        "k": [
+          9,
+          27
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 1
+      },
+      {
+        "step": 41,
+        "time": 0.8200000000000001,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 6.289999999999999,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": -3,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.710000000000003,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 3,
+            "omega": 0,
+            "mass": 6
+          }
+        ],
+        "p": [
+          -6,
+          18
+        ],
+        "k": [
+          9,
+          27
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 1
+      },
+      {
+        "step": 42,
+        "time": 0.84,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 6.2299999999999995,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": -3,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.770000000000003,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 3,
+            "omega": 0,
+            "mass": 6
+          }
+        ],
+        "p": [
+          -6,
+          18
+        ],
+        "k": [
+          9,
+          27
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 1
+      },
+      {
+        "step": 43,
+        "time": 0.86,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 6.17,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": -3,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.830000000000004,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 3,
+            "omega": 0,
+            "mass": 6
+          }
+        ],
+        "p": [
+          -6,
+          18
+        ],
+        "k": [
+          9,
+          27
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 1
+      },
+      {
+        "step": 44,
+        "time": 0.88,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 6.11,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": -3,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.890000000000004,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 3,
+            "omega": 0,
+            "mass": 6
+          }
+        ],
+        "p": [
+          -6,
+          18
+        ],
+        "k": [
+          9,
+          27
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 1
+      },
+      {
+        "step": 45,
+        "time": 0.9,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 6.050000000000001,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": -3,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.950000000000005,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 3,
+            "omega": 0,
+            "mass": 6
+          }
+        ],
+        "p": [
+          -6,
+          18
+        ],
+        "k": [
+          9,
+          27
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 1
+      },
+      {
+        "step": 46,
+        "time": 0.92,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 5.990000000000001,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": -3,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 9.010000000000005,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 3,
+            "omega": 0,
+            "mass": 6
+          }
+        ],
+        "p": [
+          -6,
+          18
+        ],
+        "k": [
+          9,
+          27
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 1
+      },
+      {
+        "step": 47,
+        "time": 0.9400000000000001,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 5.9300000000000015,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": -3,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 9.070000000000006,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 3,
+            "omega": 0,
+            "mass": 6
+          }
+        ],
+        "p": [
+          -6,
+          18
+        ],
+        "k": [
+          9,
+          27
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 1
+      },
+      {
+        "step": 48,
+        "time": 0.96,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 5.870000000000002,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": -3,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 9.130000000000006,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 3,
+            "omega": 0,
+            "mass": 6
+          }
+        ],
+        "p": [
+          -6,
+          18
+        ],
+        "k": [
+          9,
+          27
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 1
+      },
+      {
+        "step": 49,
+        "time": 0.98,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 5.810000000000002,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": -3,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 9.190000000000007,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 3,
+            "omega": 0,
+            "mass": 6
+          }
+        ],
+        "p": [
+          -6,
+          18
+        ],
+        "k": [
+          9,
+          27
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 1
+      },
+      {
+        "step": 50,
+        "time": 1,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 5.750000000000003,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": -3,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 9.250000000000007,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 3,
+            "omega": 0,
+            "mass": 6
+          }
+        ],
+        "p": [
+          -6,
+          18
+        ],
+        "k": [
+          9,
+          27
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 1
+      },
+      {
+        "step": 51,
+        "time": 1.02,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 5.690000000000003,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": -3,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 9.310000000000008,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 3,
+            "omega": 0,
+            "mass": 6
+          }
+        ],
+        "p": [
+          -6,
+          18
+        ],
+        "k": [
+          9,
+          27
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 1
+      },
+      {
+        "step": 52,
+        "time": 1.04,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 5.6300000000000034,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": -3,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 9.370000000000008,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 3,
+            "omega": 0,
+            "mass": 6
+          }
+        ],
+        "p": [
+          -6,
+          18
+        ],
+        "k": [
+          9,
+          27
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 1
+      },
+      {
+        "step": 53,
+        "time": 1.06,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 5.570000000000004,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": -3,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 9.430000000000009,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 3,
+            "omega": 0,
+            "mass": 6
+          }
+        ],
+        "p": [
+          -6,
+          18
+        ],
+        "k": [
+          9,
+          27
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 1
+      },
+      {
+        "step": 54,
+        "time": 1.08,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 5.510000000000004,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": -3,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 9.490000000000009,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 3,
+            "omega": 0,
+            "mass": 6
+          }
+        ],
+        "p": [
+          -6,
+          18
+        ],
+        "k": [
+          9,
+          27
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 1
+      },
+      {
+        "step": 55,
+        "time": 1.1,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 5.450000000000005,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": -3,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 9.55000000000001,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 3,
+            "omega": 0,
+            "mass": 6
+          }
+        ],
+        "p": [
+          -6,
+          18
+        ],
+        "k": [
+          9,
+          27
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 1
+      },
+      {
+        "step": 56,
+        "time": 1.12,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 5.390000000000005,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": -3,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 9.61000000000001,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 3,
+            "omega": 0,
+            "mass": 6
+          }
+        ],
+        "p": [
+          -6,
+          18
+        ],
+        "k": [
+          9,
+          27
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 1
+      },
+      {
+        "step": 57,
+        "time": 1.1400000000000001,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 5.330000000000005,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": -3,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 9.67000000000001,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 3,
+            "omega": 0,
+            "mass": 6
+          }
+        ],
+        "p": [
+          -6,
+          18
+        ],
+        "k": [
+          9,
+          27
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 1
+      },
+      {
+        "step": 58,
+        "time": 1.16,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 5.270000000000006,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": -3,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 9.730000000000011,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 3,
+            "omega": 0,
+            "mass": 6
+          }
+        ],
+        "p": [
+          -6,
+          18
+        ],
+        "k": [
+          9,
+          27
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 1
+      },
+      {
+        "step": 59,
+        "time": 1.18,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 5.210000000000006,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": -3,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 9.790000000000012,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 3,
+            "omega": 0,
+            "mass": 6
+          }
+        ],
+        "p": [
+          -6,
+          18
+        ],
+        "k": [
+          9,
+          27
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 1
+      },
+      {
+        "step": 60,
+        "time": 1.2,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 5.150000000000007,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": -3,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 9.850000000000012,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 3,
+            "omega": 0,
+            "mass": 6
+          }
+        ],
+        "p": [
+          -6,
+          18
+        ],
+        "k": [
+          9,
+          27
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 1
+      }
+    ],
+    "events": [
+      {
+        "step": 38,
+        "ids": [
+          "A",
+          "B"
+        ],
+        "time": 0.7499999999999993,
+        "offset": 0.009999999999999343,
+        "remaining": 0.010000000000000658,
+        "x": 7.5,
+        "n": 1,
+        "impulse": 18,
+        "incoming": [
+          {
+            "id": "A",
+            "x": 6.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 6
+          }
+        ],
+        "outgoing": [
+          {
+            "id": "A",
+            "x": 6.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": -3,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 3,
+            "omega": 0,
+            "mass": 6
+          }
+        ]
+      }
+    ]
+  },
+  "previous": {
+    "id": 5,
+    "initial": {
+      "schema": 1,
+      "title": "配重车的动量交接",
+      "units": {
+        "length": "m",
+        "time": "s",
+        "mass": "kg",
+        "velocity": "m/s",
+        "momentum": "kg·m/s",
+        "energy": "J",
+        "angle": "rad",
+        "omega": "rad/s"
+      },
+      "bodies": [
+        {
+          "id": "A",
+          "x": 2,
+          "y": 0,
+          "length": 2,
+          "angle": 0,
+          "v": 6,
+          "omega": 0,
+          "mass": 2
+        },
+        {
+          "id": "B",
+          "x": 8.5,
+          "y": 0,
+          "length": 2,
+          "angle": 0,
+          "v": 0,
+          "omega": 0,
+          "mass": 2
+        }
+      ],
+      "control": {
+        "name": "右车质量 m（kg）",
+        "target": "B",
+        "min": 1,
+        "max": 6,
+        "step": 0.25,
+        "base": 1
+      },
+      "track": {
+        "min": -0.5,
+        "max": 13.5,
+        "major": 1,
+        "minor": 0.2,
+        "positive": "right"
+      },
+      "clock": {
+        "dt": 0.02,
+        "steps": 60,
+        "rate": 0.25,
+        "referenceSteps": [
+          0,
+          37,
+          38,
+          60
+        ]
+      },
+      "restitution": 1,
+      "probe": {
+        "body": "A",
+        "field": "v",
+        "phase": "outgoing",
+        "sampleStep": 38
+      }
+    },
+    "changes": [
+      {
+        "id": 1,
+        "source": "load",
+        "fromStep": 0,
+        "fromMass": null,
+        "mass": 1
+      },
+      {
+        "id": 2,
+        "source": "number",
+        "fromStep": 3,
+        "fromMass": 1,
+        "mass": 4
+      },
+      {
+        "id": 3,
+        "source": "reset",
+        "fromStep": 38,
+        "fromMass": 4,
+        "mass": 1
+      },
+      {
+        "id": 4,
+        "source": "reset",
+        "fromStep": 0,
+        "fromMass": 1,
+        "mass": 1
+      },
+      {
+        "id": 5,
+        "source": "plate",
+        "fromStep": 60,
+        "fromMass": 1,
+        "mass": 2
+      }
+    ],
+    "probe": 0,
+    "frames": [
+      {
+        "step": 0,
+        "time": 0,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 2,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 2
+          }
+        ],
+        "p": [
+          12,
+          0
+        ],
+        "k": [
+          36,
+          0
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 0
+      },
+      {
+        "step": 1,
+        "time": 0.02,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 2.12,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 2
+          }
+        ],
+        "p": [
+          12,
+          0
+        ],
+        "k": [
+          36,
+          0
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 0
+      },
+      {
+        "step": 2,
+        "time": 0.04,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 2.24,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 2
+          }
+        ],
+        "p": [
+          12,
+          0
+        ],
+        "k": [
+          36,
+          0
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 0
+      },
+      {
+        "step": 3,
+        "time": 0.06,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 2.3600000000000003,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 2
+          }
+        ],
+        "p": [
+          12,
+          0
+        ],
+        "k": [
+          36,
+          0
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 0
+      },
+      {
+        "step": 4,
+        "time": 0.08,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 2.4800000000000004,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 2
+          }
+        ],
+        "p": [
+          12,
+          0
+        ],
+        "k": [
+          36,
+          0
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 0
+      },
+      {
+        "step": 5,
+        "time": 0.1,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 2.6000000000000005,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 2
+          }
+        ],
+        "p": [
+          12,
+          0
+        ],
+        "k": [
+          36,
+          0
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 0
+      },
+      {
+        "step": 6,
+        "time": 0.12,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 2.7200000000000006,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 2
+          }
+        ],
+        "p": [
+          12,
+          0
+        ],
+        "k": [
+          36,
+          0
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 0
+      },
+      {
+        "step": 7,
+        "time": 0.14,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 2.8400000000000007,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 2
+          }
+        ],
+        "p": [
+          12,
+          0
+        ],
+        "k": [
+          36,
+          0
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 0
+      },
+      {
+        "step": 8,
+        "time": 0.16,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 2.960000000000001,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 2
+          }
+        ],
+        "p": [
+          12,
+          0
+        ],
+        "k": [
+          36,
+          0
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 0
+      },
+      {
+        "step": 9,
+        "time": 0.18,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 3.080000000000001,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 2
+          }
+        ],
+        "p": [
+          12,
+          0
+        ],
+        "k": [
+          36,
+          0
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 0
+      },
+      {
+        "step": 10,
+        "time": 0.2,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 3.200000000000001,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 2
+          }
+        ],
+        "p": [
+          12,
+          0
+        ],
+        "k": [
+          36,
+          0
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 0
+      },
+      {
+        "step": 11,
+        "time": 0.22,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 3.320000000000001,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 2
+          }
+        ],
+        "p": [
+          12,
+          0
+        ],
+        "k": [
+          36,
+          0
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 0
+      },
+      {
+        "step": 12,
+        "time": 0.24,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 3.4400000000000013,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 2
+          }
+        ],
+        "p": [
+          12,
+          0
+        ],
+        "k": [
+          36,
+          0
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 0
+      },
+      {
+        "step": 13,
+        "time": 0.26,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 3.5600000000000014,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 2
+          }
+        ],
+        "p": [
+          12,
+          0
+        ],
+        "k": [
+          36,
+          0
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 0
+      },
+      {
+        "step": 14,
+        "time": 0.28,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 3.6800000000000015,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 2
+          }
+        ],
+        "p": [
+          12,
+          0
+        ],
+        "k": [
+          36,
+          0
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 0
+      },
+      {
+        "step": 15,
+        "time": 0.3,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 3.8000000000000016,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 2
+          }
+        ],
+        "p": [
+          12,
+          0
+        ],
+        "k": [
+          36,
+          0
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 0
+      },
+      {
+        "step": 16,
+        "time": 0.32,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 3.9200000000000017,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 2
+          }
+        ],
+        "p": [
+          12,
+          0
+        ],
+        "k": [
+          36,
+          0
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 0
+      },
+      {
+        "step": 17,
+        "time": 0.34,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 4.040000000000002,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 2
+          }
+        ],
+        "p": [
+          12,
+          0
+        ],
+        "k": [
+          36,
+          0
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 0
+      },
+      {
+        "step": 18,
+        "time": 0.36,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 4.160000000000002,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 2
+          }
+        ],
+        "p": [
+          12,
+          0
+        ],
+        "k": [
+          36,
+          0
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 0
+      },
+      {
+        "step": 19,
+        "time": 0.38,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 4.280000000000002,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 2
+          }
+        ],
+        "p": [
+          12,
+          0
+        ],
+        "k": [
+          36,
+          0
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 0
+      },
+      {
+        "step": 20,
+        "time": 0.4,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 4.400000000000002,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 2
+          }
+        ],
+        "p": [
+          12,
+          0
+        ],
+        "k": [
+          36,
+          0
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 0
+      },
+      {
+        "step": 21,
+        "time": 0.42,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 4.520000000000002,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 2
+          }
+        ],
+        "p": [
+          12,
+          0
+        ],
+        "k": [
+          36,
+          0
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 0
+      },
+      {
+        "step": 22,
+        "time": 0.44,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 4.640000000000002,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 2
+          }
+        ],
+        "p": [
+          12,
+          0
+        ],
+        "k": [
+          36,
+          0
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 0
+      },
+      {
+        "step": 23,
+        "time": 0.46,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 4.7600000000000025,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 2
+          }
+        ],
+        "p": [
+          12,
+          0
+        ],
+        "k": [
+          36,
+          0
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 0
+      },
+      {
+        "step": 24,
+        "time": 0.48,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 4.880000000000003,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 2
+          }
+        ],
+        "p": [
+          12,
+          0
+        ],
+        "k": [
+          36,
+          0
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 0
+      },
+      {
+        "step": 25,
+        "time": 0.5,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 5.000000000000003,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 2
+          }
+        ],
+        "p": [
+          12,
+          0
+        ],
+        "k": [
+          36,
+          0
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 0
+      },
+      {
+        "step": 26,
+        "time": 0.52,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 5.120000000000003,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 2
+          }
+        ],
+        "p": [
+          12,
+          0
+        ],
+        "k": [
+          36,
+          0
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 0
+      },
+      {
+        "step": 27,
+        "time": 0.54,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 5.240000000000003,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 2
+          }
+        ],
+        "p": [
+          12,
+          0
+        ],
+        "k": [
+          36,
+          0
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 0
+      },
+      {
+        "step": 28,
+        "time": 0.56,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 5.360000000000003,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 2
+          }
+        ],
+        "p": [
+          12,
+          0
+        ],
+        "k": [
+          36,
+          0
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 0
+      },
+      {
+        "step": 29,
+        "time": 0.58,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 5.480000000000003,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 2
+          }
+        ],
+        "p": [
+          12,
+          0
+        ],
+        "k": [
+          36,
+          0
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 0
+      },
+      {
+        "step": 30,
+        "time": 0.6,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 5.600000000000003,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 2
+          }
+        ],
+        "p": [
+          12,
+          0
+        ],
+        "k": [
+          36,
+          0
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 0
+      },
+      {
+        "step": 31,
+        "time": 0.62,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 5.720000000000003,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 2
+          }
+        ],
+        "p": [
+          12,
+          0
+        ],
+        "k": [
+          36,
+          0
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 0
+      },
+      {
+        "step": 32,
+        "time": 0.64,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 5.840000000000003,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 2
+          }
+        ],
+        "p": [
+          12,
+          0
+        ],
+        "k": [
+          36,
+          0
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 0
+      },
+      {
+        "step": 33,
+        "time": 0.66,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 5.9600000000000035,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 2
+          }
+        ],
+        "p": [
+          12,
+          0
+        ],
+        "k": [
+          36,
+          0
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 0
+      },
+      {
+        "step": 34,
+        "time": 0.68,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 6.080000000000004,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 2
+          }
+        ],
+        "p": [
+          12,
+          0
+        ],
+        "k": [
+          36,
+          0
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 0
+      },
+      {
+        "step": 35,
+        "time": 0.7000000000000001,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 6.200000000000004,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 2
+          }
+        ],
+        "p": [
+          12,
+          0
+        ],
+        "k": [
+          36,
+          0
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 0
+      },
+      {
+        "step": 36,
+        "time": 0.72,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 6.320000000000004,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 2
+          }
+        ],
+        "p": [
+          12,
+          0
+        ],
+        "k": [
+          36,
+          0
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 0
+      },
+      {
+        "step": 37,
+        "time": 0.74,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 6.440000000000004,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 2
+          }
+        ],
+        "p": [
+          12,
+          0
+        ],
+        "k": [
+          36,
+          0
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 0
+      },
+      {
+        "step": 38,
+        "time": 0.76,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 6.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.560000000000004,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          }
+        ],
+        "p": [
+          0,
+          12
+        ],
+        "k": [
+          0,
+          36
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 1
+      },
+      {
+        "step": 39,
+        "time": 0.78,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 6.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.680000000000003,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          }
+        ],
+        "p": [
+          0,
+          12
+        ],
+        "k": [
+          0,
+          36
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 1
+      },
+      {
+        "step": 40,
+        "time": 0.8,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 6.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.800000000000002,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          }
+        ],
+        "p": [
+          0,
+          12
+        ],
+        "k": [
+          0,
+          36
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 1
+      },
+      {
+        "step": 41,
+        "time": 0.8200000000000001,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 6.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.920000000000002,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          }
+        ],
+        "p": [
+          0,
+          12
+        ],
+        "k": [
+          0,
+          36
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 1
+      },
+      {
+        "step": 42,
+        "time": 0.84,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 6.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 9.040000000000001,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          }
+        ],
+        "p": [
+          0,
+          12
+        ],
+        "k": [
+          0,
+          36
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 1
+      },
+      {
+        "step": 43,
+        "time": 0.86,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 6.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 9.16,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          }
+        ],
+        "p": [
+          0,
+          12
+        ],
+        "k": [
+          0,
+          36
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 1
+      },
+      {
+        "step": 44,
+        "time": 0.88,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 6.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 9.28,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          }
+        ],
+        "p": [
+          0,
+          12
+        ],
+        "k": [
+          0,
+          36
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 1
+      },
+      {
+        "step": 45,
+        "time": 0.9,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 6.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 9.399999999999999,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          }
+        ],
+        "p": [
+          0,
+          12
+        ],
+        "k": [
+          0,
+          36
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 1
+      },
+      {
+        "step": 46,
+        "time": 0.92,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 6.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 9.519999999999998,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          }
+        ],
+        "p": [
+          0,
+          12
+        ],
+        "k": [
+          0,
+          36
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 1
+      },
+      {
+        "step": 47,
+        "time": 0.9400000000000001,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 6.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 9.639999999999997,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          }
+        ],
+        "p": [
+          0,
+          12
+        ],
+        "k": [
+          0,
+          36
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 1
+      },
+      {
+        "step": 48,
+        "time": 0.96,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 6.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 9.759999999999996,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          }
+        ],
+        "p": [
+          0,
+          12
+        ],
+        "k": [
+          0,
+          36
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 1
+      },
+      {
+        "step": 49,
+        "time": 0.98,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 6.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 9.879999999999995,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          }
+        ],
+        "p": [
+          0,
+          12
+        ],
+        "k": [
+          0,
+          36
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 1
+      },
+      {
+        "step": 50,
+        "time": 1,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 6.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 9.999999999999995,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          }
+        ],
+        "p": [
+          0,
+          12
+        ],
+        "k": [
+          0,
+          36
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 1
+      },
+      {
+        "step": 51,
+        "time": 1.02,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 6.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 10.119999999999994,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          }
+        ],
+        "p": [
+          0,
+          12
+        ],
+        "k": [
+          0,
+          36
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 1
+      },
+      {
+        "step": 52,
+        "time": 1.04,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 6.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 10.239999999999993,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          }
+        ],
+        "p": [
+          0,
+          12
+        ],
+        "k": [
+          0,
+          36
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 1
+      },
+      {
+        "step": 53,
+        "time": 1.06,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 6.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 10.359999999999992,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          }
+        ],
+        "p": [
+          0,
+          12
+        ],
+        "k": [
+          0,
+          36
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 1
+      },
+      {
+        "step": 54,
+        "time": 1.08,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 6.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 10.479999999999992,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          }
+        ],
+        "p": [
+          0,
+          12
+        ],
+        "k": [
+          0,
+          36
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 1
+      },
+      {
+        "step": 55,
+        "time": 1.1,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 6.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 10.59999999999999,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          }
+        ],
+        "p": [
+          0,
+          12
+        ],
+        "k": [
+          0,
+          36
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 1
+      },
+      {
+        "step": 56,
+        "time": 1.12,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 6.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 10.71999999999999,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          }
+        ],
+        "p": [
+          0,
+          12
+        ],
+        "k": [
+          0,
+          36
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 1
+      },
+      {
+        "step": 57,
+        "time": 1.1400000000000001,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 6.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 10.83999999999999,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          }
+        ],
+        "p": [
+          0,
+          12
+        ],
+        "k": [
+          0,
+          36
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 1
+      },
+      {
+        "step": 58,
+        "time": 1.16,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 6.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 10.959999999999988,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          }
+        ],
+        "p": [
+          0,
+          12
+        ],
+        "k": [
+          0,
+          36
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 1
+      },
+      {
+        "step": 59,
+        "time": 1.18,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 6.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 11.079999999999988,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          }
+        ],
+        "p": [
+          0,
+          12
+        ],
+        "k": [
+          0,
+          36
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 1
+      },
+      {
+        "step": 60,
+        "time": 1.2,
+        "bodies": [
+          {
+            "id": "A",
+            "x": 6.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 11.199999999999987,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          }
+        ],
+        "p": [
+          0,
+          12
+        ],
+        "k": [
+          0,
+          36
+        ],
+        "momentum": 12,
+        "energy": 36,
+        "dP": 0,
+        "dK": 0,
+        "eventCount": 1
+      }
+    ],
+    "events": [
+      {
+        "step": 38,
+        "ids": [
+          "A",
+          "B"
+        ],
+        "time": 0.7499999999999993,
+        "offset": 0.009999999999999343,
+        "remaining": 0.010000000000000658,
+        "x": 7.5,
+        "n": 1,
+        "impulse": 12,
+        "incoming": [
+          {
+            "id": "A",
+            "x": 6.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 2
+          }
+        ],
+        "outgoing": [
+          {
+            "id": "A",
+            "x": 6.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 0,
+            "omega": 0,
+            "mass": 2
+          },
+          {
+            "id": "B",
+            "x": 8.5,
+            "y": 0,
+            "length": 2,
+            "angle": 0,
+            "v": 6,
+            "omega": 0,
+            "mass": 2
+          }
+        ]
+      }
+    ]
+  }
+}

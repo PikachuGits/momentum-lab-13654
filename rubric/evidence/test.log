@@ -1,0 +1,13 @@
+PASS edges=6 overlap=rejected clock=7 abs(v) momentum=20 expected=12
+Node v22.22.3 Playwright 1.66.0 Chromium 160.0.8195.19
+PASS 1280×900 dpr=1 pause=2,2,3 invalid=4 probes=2,-2,2 resets=0,0
+PASS mass grid=21 samples [1,6] kg step=0.25
+PASS 1280 stepped=continuous=replayed events=1 finalStep=60
+PASS 390×844 dpr=2 pause=2,2,3 invalid=4 probes=2,-2,2 resets=0,0
+PASS 390 stepped=continuous=replayed events=1 finalStep=60
+PASS comparisons=31473 maxAbs=2.1316282072803006e-14 markers=96 maxCSS=0.435948 px
+replay exit=0 PASS width=1280 probes=2,-2,2 maxError=8.881784197001252e-15
+PASS width=390 probes=2,-2,2 maxError=8.881784197001252e-15
+fault exit=1 FAIL row=2 field=run.probe expected=-2 actual=2
+PASS missing sample ENOENT exit=1
+PASS all checks
